@@ -6,6 +6,28 @@
         <description>Neueste Updates und Wörterbuch-Erweiterungen für Davlanggisch Docs macOS.</description>
         <language>de</language>
 
+        <!-- ==================== VERSION 1.2.3 (BUILD 14) ==================== -->
+        <item>
+            <title>Davlanggisch Docs Version 1.2.3</title>
+            <description><![CDATA[
+                <h2>Neuheiten &amp; Verbesserungen in Davlanggisch Docs 1.2.3 (Build 14):</h2>
+                <ul>
+                    <li><strong>Lokale Speicher-Abfrage mit Speicherort-Auswahl:</strong> Beim Fertigstellen oder Schließen eines Text- oder Wörterbuch-Dokuments fragt die App automatisch, ob das Dokument lokal gespeichert werden soll, und öffnet den nativen Speicherort-Dialog.</li>
+                    <li><strong>Konto löschen &amp; Wörterbuch herunterladen:</strong> Im Kontomenü kannst du ab sofort das gesamte Live-Wörterbuch herunterladen oder dein Konto dauerhaft aus Supabase löschen. Der alte lokale <code>session.json</code>-Workaround wurde entfernt.</li>
+                    <li><strong>Vollständig optimiertes Handy-Layout &amp; Google-Docs-Plus-Knopf (Website):</strong> Die Web-Version passt sich jetzt sauber an Smartphone-Bildschirme an und bietet unten rechts einen blauen Plus-Knopf für schnellen Zugriff auf Wörter erfinden, leeres Dokument, Wörterbuch-Dokument und Gesamtwörterbuch-Download.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Sat, 19 Dec 2026 10:19:12 +0100</pubDate>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/rolfmuff17-dot/Davlanggisch-docs-macOS-Edition/releases/download/v1.2.3/DavlanggischDocs-1.2.3.dmg"
+                length="2498574"
+                type="application/x-apple-diskimage"
+                sparkle:edSignature="bojbgNUV84b3H73XSL3zRXGVABb0B8zV2vyd8ctl26Ov+d0UBdwf+Shf8gbBNlxnnDkPkYV6fQrJ2Zv4N0V7BA==" />
+        </item>
+
         <!-- ==================== VERSION 1.2.2 (BUILD 13) ==================== -->
         <item>
             <title>Davlanggisch Docs Version 1.2.2</title>
